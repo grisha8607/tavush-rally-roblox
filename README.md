@@ -1,21 +1,17 @@
-# Tavush Rally 84 · Checkpoint Sprint
+# Tavush Rally: Apex
 
-A single-player arcade rally prototype by Grigor Apinyan, set on a stylized mountain road inspired by Tavush, Armenia. Drive through four checkpoints in order and finish as quickly as you can.
+A single-player arcade rally game by Grigor Apinyan. Drive six fictional rally cars on Wet Highway, Debed Pass, and Saffron Dunes in a three-lap Time Trial or a race against five computer-controlled rivals.
 
-[![Tavush Rally 84 concept preview](preview.gif)](tavush-rally-demo.mp4)
+**[Download the playable v1.0.0 build](https://github.com/grisha8607/tavush-rally-roblox/releases/download/v1.0.0/Tavush-Rally-Apex-Debed-Fix.rbxlx)** · [Release notes](https://github.com/grisha8607/tavush-rally-roblox/releases/tag/v1.0.0)
 
-[Watch / download the MP4](tavush-rally-demo.mp4) · [Download the Studio place](Tavush-Rally-84.rbxlx)
+## Play in Roblox Studio
 
-**The clip is a Blender concept preview, not a recording from Roblox Studio.** It uses the detailed [Tavush Rally 84 portfolio car](https://github.com/grisha8607/blender-portfolio#01--tavush-rally-84). The included Studio project builds a lighter, parts-based version without external asset IDs.
+1. Open `Tavush-Rally-Apex-Debed-Fix.rbxlx` in Roblox Studio.
+2. Press **F5 (Play)**, then pick your car, stage and mode in the garage.
+3. Drive with **WASD** or **arrow keys**. **Space** drifts, **C** changes the camera, and **Q** recovers the car.
 
-## Open in Roblox Studio
+This build has the revised road shoulder, wheel contact and camera near Debed Pass's cliff. The public Roblox launch is pending. This release does not include online multiplayer.
 
-1. Download `Tavush-Rally-84.rbxlx` and open it in Roblox Studio.
-2. Start **Play** (**F5**), not **Run**. The map appears after the local scripts start.
-3. Drive with **WASD** or the arrow keys, brake with **Space**, and press **R** to restart. The timer starts when you cross the start line. The best time lasts until you stop the playtest.
+## Source
 
-## Source and verification
-
-- `Rally.client.luau` builds the road, checkpoints, car, camera and HUD. The prototype is local to one player; there is no server leaderboard or persistence.
-- `pack.py` rebuilds the place XML. `check.py` checks the embedded script and exercises the checkpoint-crossing logic with a Lua 5.4 shared library (the script uses a Lua-compatible subset of Luau).
-- The place XML and core crossing logic were checked offline. A Roblox Studio playtest is still needed. This is not a published Roblox experience.
+The Luau modules, packer and offline checks are in [src](src). See the [build instructions](src/README.md). The first prototype remains available in the repository's commit history.
