@@ -15,3 +15,8 @@ This build has the revised road shoulder, wheel contact and camera near Debed Pa
 ## Source
 
 The Luau modules, packer and offline checks are in [src](src). See the [build instructions](src/README.md). The first prototype remains available in the repository's commit history.
+
+---
+
+**Grigor Apinyan** · Available for remote work and freelance projects  
+[apinyangrigor@gmail.com](mailto:apinyangrigor@gmail.com) · [LinkedIn](https://www.linkedin.com/in/grigor-apinyan-967949444/)
